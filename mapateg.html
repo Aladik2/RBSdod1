@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карта України</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            text-align: center; 
+            background-color: #f9f9f9;
+        }
+
+        h1 {
+            margin-top: 30px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .map-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+            .map-wrapper img {
+                max-width: 100%; 
+                height: auto; 
+                border: 2px solid #ccc; 
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+            }
+    </style>
+</head>
+<body>
+
+    <h1>Мапа України</h1>
+
+    <div class="map-wrapper">
+        <img src="mapadod1.png" alt="Адміністративна карта України" usemap="#ukraine-regions">
+    </div>
+    <h2 id="region-name" style="min-height: 40px; color: #0056b3;">
+        Наведіть курсор на область
+    </h2>
+    <map name="ukraine-regions">
+        <area shape="poly" coords="839,411,964,350,904,278,920,269,903,265,916,234,911,211,816,190,805,261" href="#" alt="Луганська область" title="Луганська область">
+        <area shape="poly" coords="839,411,842,412,781,435,769,414,786,391,749,364,763,309,805,261" href="#" alt="Донецька область" title="Донецька область">
+        <area shape="poly" coords="774,166,738,187,709,171,657,196,655,214,683,233,664,270,712,284,734,314,763,309,805,261,816,190" href="#" alt="Харківська область" title="Харківська область">
+        <area shape="poly" coords="596,306,570,363,573,395,616,402,667,391,675,346,719,351,749,364,763,309,734,314,712,284,664,270" href="#" alt="Дніпропетровська область" title="Дніпропетровська область">
+        <area shape="poly" coords="681,490,781,435,769,414,786,391,749,364,719,351,675,346,667,391,616,402,633,405,653,501" href="#" alt="Запорізька область" title="Запорізька область">
+        <area shape="poly" coords="573,395,616,402,633,405,653,501,599,509,544,508,499,475,519,462,564,447" href="#" alt="Херсонська область" title="Херсонська область">
+        <area shape="poly" coords="476,468,483,435,457,394,439,393,434,352,503,357,526,383,570,363,573,395,564,447,519,462,499,475" href="#" alt="Миколаївська область" title="Миколаївська область">
+        <area shape="poly" coords="549,563,626,635,768,553,599,509,544,508" href="#" alt="Автономна Республіка Крим" title="Автономна Республіка Крим">
+        <area shape="poly" coords="400,574,321,556,367,476,421,484,365,364,434,352,439,393,457,394,483,435,476,468" href="#" alt="Одеська область" title="Одеська область">
+
+        <area shape="poly" coords="407,349,533,283,582,284,589,293,611,297,596,306,570,363,526,383,503,357,434,352,365,364" href="#" alt="Кіровоградська область" title="Кіровоградська область">
+        <area shape="poly" coords="625,174,566,174,522,195,551,247,584,280,589,293,611,297,596,306,664,270,683,233,655,214,657,196,709,171" href="#" alt="Полтавська область" title="Полтавська область">
+        <area shape="poly" coords="494,230,474,229,464,261,407,274,420,330,407,349,533,283,551,247,522,195" href="#" alt="Черкаська область" title="Черкаська область">
+        <area shape="poly" coords="661,114,581,33,566,174,625,174,709,171,738,187,774,166" href="#" alt="Сумська область" title="Сумська область">
+        <area shape="poly" coords="447,116,466,56,581,33,566,174,522,195,494,230,486,175,511,171" href="#" alt="Чернігівська область" title="Чернігівська область">
+        <area shape="poly" coords="394,240,353,228,311,245,311,275,292,280,292,329,365,364,407,349,407,274" href="#" alt="Вінницька область" title="Вінницька область">
+        <area shape="poly" coords="392,108,447,116,486,175,494,230,474,229,464,261,394,240" href="#" alt="Київська область" title="Київська область">
+
+        <area shape="poly" coords="314,90,392,108,394,240,353,228,311,245,287,171,214,60" href="#" alt="Житомирська область" title="Житомирська область">
+        <area shape="poly" coords="214,60,287,171,239,194,196,204,188,162,233,134,214,102" href="#" alt="Рівненська область" title="Рівненська область">
+        <area shape="poly" coords="161,55,214,60,214,102,233,134,188,162,141,156,122,72" href="#" alt="Волинська область" title="Волинська область">
+        <area shape="poly" coords="141,156,188,162,196,204,155,245,138,328,100,292,97,289,69,259,122,72" href="#" alt="Львівська область" title="Львівська область">
+        <area shape="poly" coords="28,305,69,259,97,289,100,292,138,328,144,353,58,343" href="#" alt="Закарпатська область" title="Закарпатська область">
+        <area shape="poly" coords="144,353,138,328,155,245,199,305,160,369" href="#" alt="Івано-Франківська область" title="Івано-Франківська область">
+        <area shape="poly" coords="196,204,239,194,232,246,199,305,155,245" href="#" alt="Тернопільська область" title="Тернопільська область">
+        <area shape="poly" coords="287,171,311,245,311,275,292,280,199,305,232,246,239,194" href="#" alt="Хмельницька область" title="Хмельницька область">
+        <area shape="poly" coords="160,369,199,305,288,312,292,329,221,355" href="#" alt="Чернівецька область" title="Чернівецька область">
+    </map>
+
+    <script>
+        const displayElement = document.getElementById('region-name');
+
+        const areas = document.querySelectorAll('area');
+
+        areas.forEach(area => {
+
+        area.addEventListener('mouseover', function() {
+        // this.title бере текст із атрибута title поточної зони
+        displayElement.textContent = this.title;
+
+        });
+
+        area.addEventListener('mouseout', function() {
+        displayElement.textContent = 'Наведіть курсор на область';
+        });
+        });
+    </script>
+
+</body>
+</html>
